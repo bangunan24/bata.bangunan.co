@@ -1,57 +1,56 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Dedi
+    name: Toni
     message: >-
-      Saya memilih bata merah dari bata.bangunan.co untuk pembangunan rumah
-      saya, dan hasilnya mengagumkan. Kualitas produk solid dan proses
-      pengiriman sesuai jadwal.
+      Saya memesan bata merah dari bata.bangunan.co untuk konstruksi rumah saya,
+      dan hasilnya memenuhi ekspektasi. Kualitas material terbaik dan
+      pengirimannya sesuai jadwal.
     response: >-
       Terima kasih, atas kepercayaannya. Kami senang produk bata kami dapat
       memfasilitasi proyek Anda.
     rating: 4
   - avatar: /images/admin/avatar2.png
-    name: Maya
+    name: Fitri
     message: >-
-      bata.bangunan.co mendukung dalam memilih jenis bata untuk pembangunan
-      rumah saya. Material yang saya beli terbaik dan sesuai dengan kebutuhan
+      bata.bangunan.co sangat membantu dalam menentukan jenis bata untuk proyek
+      rumah saya. Produk yang saya beli berkualitas dan sesuai dengan kebutuhan
       saya.
     response: >-
-      Terima kasih! Kami senang dapat membantu Anda dalam memilih produk yang
-      sesuai dengan kebutuhan.
+      Kami sangat menghargai ulasan Anda. Senang mendengar bahwa Anda puas
+      dengan produk bata dari kami.
     rating: 5
   - avatar: /images/admin/avatar3.png
-    name: Joko
+    name: Ali
     message: >-
-      Bata hebel dari bata.bangunan.co sangat cocok untuk proyek konstruksi
-      perumahan saya. Pembelian dan pengantaran juga tidak lama dan COD
-      diterima.
+      Bata hebel dari bata.bangunan.co tepat untuk proyek proyek besar saya.
+      Proses pembelian dan pengantaran juga efisien dan bisa bayar COD.
     response: >-
-      Terima kasih! Kami berkomitmen untuk menyediakan bata terbaik dengan
+      Terima kasih! Kami berkomitmen untuk menyediakan bata berkualitas dengan
       layanan terdepan.
     rating: 4
   - avatar: /images/admin/avatar4.png
     name: Rio
     message: >-
-      Saya sangat puas dengan bata merah dari bata.bangunan.co. Kualitasnya
-      sangat baik dan tepat untuk proyek konstruksi saya.
+      Saya senang dengan bata merah dari bata.bangunan.co. Kualitasnya sangat
+      baik dan ideal untuk proyek pembangunan saya.
     response: >-
       Senang mendengar Anda puas dengan produk kami. Terima kasih atas
       kepercayaannya!
     rating: 4
   - avatar: /images/admin/avatar5.png
-    name: Rina
+    name: Ayu
     message: >-
       Pelayanan bata.bangunan.co sangat memuaskan. Material produk bata yang
-      saya beli terbaik dan memuaskan. 
+      saya beli berkualitas tinggi dan sesuai dengan harapan saya. 
     response: >-
-      Kami sangat menghargai kepercayaan Anda. Senang produk kami dapat
-      mendukung proyek Anda.
+      Terima kasih! Kami senang dapat membantu mewujudkan proyek Anda dengan
+      bata unggulan.
     rating: 4
   - avatar: /images/admin/avatar6.png
-    name: Agus
+    name: Benny
     message: >-
-      Produk bata dari bata.bangunan.co sangat pas dengan spesifikasi proyek
-      konstruksi rumah saya. Proses pengirimannya cepat dan aman.
+      Material bata dari bata.bangunan.co cocok sekali dengan spesifikasi proyek
+      renovasi rumah saya. Pengantaran barangnya efisien dan terjamin.
     response: >-
       Kami senang mendengar bahwa Anda puas dengan produk bata kami. Terima
       kasih atas ulasannya!
